@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">YoyoTakeHomeAssessment</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="user_id_place_holder">ID: %1s</string>
+    <string name="go">Go</string>
+    <string name="loading">Loading Users...</string>
+    <string name="an_error_occurred">An error occurred</string>
+    <string name="retry">Retry</string>
+</resources>
